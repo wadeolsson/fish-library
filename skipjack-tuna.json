@@ -1,0 +1,6 @@
+{
+  "species": "Skipjack tuna",
+  "length_cm": 80.0,
+  "swim_speed": 1.0,
+  "behavior": "schooling"
+}

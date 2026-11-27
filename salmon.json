@@ -1,0 +1,6 @@
+{
+  "species": "salmon",
+  "length_cm": 100.0,
+  "swim_speed": 1.0,
+  "behavior": "schooling"
+}

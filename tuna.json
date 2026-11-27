@@ -1,0 +1,6 @@
+{
+  "species": "tuna",
+  "length_cm": 50.0,
+  "swim_speed": 0.5,
+  "behavior": "schooling"
+}
